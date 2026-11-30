@@ -1,5 +1,5 @@
 // JavaScript port of authwatch's parser and detector (authwatch/parser.py, detector.py).
-// Parity with the Python version is checked by tests/lab.test.mjs.
+// tests/lab.test.mjs compares the output with the Python version.
 
 const LINE = /^(?<ts>[A-Z][a-z]{2}\s+\d{1,2}\s\d{2}:\d{2}:\d{2})\s+(?<host>\S+)\s+sshd(?:\[\d+\])?:\s+(?<msg>.*)$/;
 const FAILED = /^Failed (?<method>\S+) for (?<invalid>invalid user )?(?<user>\S+) from (?<ip>[0-9A-Fa-f.:]+) port \d+/;

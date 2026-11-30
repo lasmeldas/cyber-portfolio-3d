@@ -153,13 +153,13 @@
       </div>
 
       <div class="pane" data-pane="dev">
-        <p class="pane-note">All eight tools: JSON, Base64, JWT, Hash, Regex, Time, Diff and UUID. <a href="devtoolbox/" target="_blank" rel="noopener">Open in its own page &rarr;</a></p>
+        <p class="pane-note">Eight everyday developer tools: JSON, Base64, JWT, Hash, Regex, Time, Diff and UUID. <a href="devtoolbox/" target="_blank" rel="noopener">Open in its own page &rarr;</a></p>
         <iframe id="dev-frame" class="dev-frame" title="devtoolbox" data-src="devtoolbox/?theme=dark" loading="lazy"></iframe>
       </div>
 
       <div class="pane" data-pane="pass" hidden>
-        <p class="pane-note">The passguard analysis, ported to JavaScript. I checked it against the real Python tool on 152 passwords and the results were identical. <a href="https://github.com/lasmeldas/passguard" target="_blank" rel="noopener">Source &rarr;</a></p>
-        <label for="pw-in" class="lab-label">Try a password (use a made-up one, not a real one)</label>
+        <p class="pane-note">My password analyzer, running right here. Type a made-up password to see how strong it is and what to fix. <a href="https://github.com/lasmeldas/passguard" target="_blank" rel="noopener">Source &rarr;</a></p>
+        <label for="pw-in" class="lab-label">Try a password (a made-up one, never a real one)</label>
         <input id="pw-in" class="lab-input" type="text" autocomplete="off" spellcheck="false" placeholder="e.g. Summer2019!">
         <div id="pw-out" class="result" aria-live="polite"></div>
         <dl class="lab-out">
@@ -169,7 +169,7 @@
       </div>
 
       <div class="pane" data-pane="ssh" hidden>
-        <p class="pane-note">The authwatch detection rules, ported to JavaScript and checked against the real Python tool on 28 logs. The sample below is made-up data. <a href="https://github.com/lasmeldas/authwatch" target="_blank" rel="noopener">Source &rarr;</a></p>
+        <p class="pane-note">My SSH log detector, running here. Paste a log, or load the sample, and it flags brute-force bursts. The sample is made-up data. <a href="https://github.com/lasmeldas/authwatch" target="_blank" rel="noopener">Source &rarr;</a></p>
         <label for="ssh-in" class="lab-label">Paste an OpenSSH auth log (or use the sample)</label>
         <textarea id="ssh-in" class="lab-input" rows="7" spellcheck="false"></textarea>
         <div class="lab-actions">
@@ -182,7 +182,7 @@
       </div>
 
       <div class="pane" data-pane="ml" hidden>
-        <p class="pane-note">k-NN and k-means as in ml-from-scratch, here in JavaScript. The k-NN answers were checked against the Python code on 12 random datasets. <a href="https://github.com/lasmeldas/ml-from-scratch" target="_blank" rel="noopener">Source &rarr;</a></p>
+        <p class="pane-note">k-NN and k-means from my ml-from-scratch project. Click to place points and watch the regions change. <a href="https://github.com/lasmeldas/ml-from-scratch" target="_blank" rel="noopener">Source &rarr;</a></p>
         <div class="lab-actions">
           <label class="inline">Algorithm
             <select id="ml-mode"><option value="knn">k-NN classifier</option><option value="kmeans">k-means clustering</option></select>
