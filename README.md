@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="cyber-portfolio-3d: an interactive 3D portfolio built with Three.js" width="100%">
+  <img src="docs/banner.svg" alt="cyber-portfolio-3d: my portfolio, built with Three.js" width="100%">
 </p>
 
 <p align="center">
