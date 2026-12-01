@@ -94,4 +94,4 @@ cyber-portfolio-3d/
 
 ## Lab and tests
 
-The **Lab** section lets visitors try the projects in the browser: devtoolbox (embedded), passguard, authwatch and a k-NN / k-means playground. The passguard and authwatch versions are JavaScript ports in `lab/`. `tests/lab.test.mjs` checks them against outputs produced by the real Python tools (152 passwords, 28 logs, 12 k-NN datasets); regenerate the fixtures with `tests/make_fixtures.py`, then run `node --test tests/lab.test.mjs`.
+The **Lab** section lets visitors try my projects in the browser: devtoolbox (embedded), passguard, authwatch and a k-NN / k-means playground. The passguard and authwatch versions live in `lab/`, and `tests/lab.test.mjs` compares them with the Python originals. Run the tests with `node --test tests/lab.test.mjs`.
